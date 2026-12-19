@@ -1,0 +1,101 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Para.tn Patient</string>
+
+    <!-- Connexion -->
+    <string name="login_title">Para.tn</string>
+    <string name="login_subtitle">Trouvez un professionnel paramédical</string>
+    <string name="login_email_hint">E-mail</string>
+    <string name="login_password_hint">Mot de passe</string>
+    <string name="login_button">Se connecter</string>
+    <string name="login_create_account_link">Pas encore de compte ? Créer un compte</string>
+    <string name="login_browse_without_account">Parcourir sans compte</string>
+    <string name="login_error_generic">Impossible de se connecter. Réessaie.</string>
+
+    <!-- Inscription -->
+    <string name="register_title">Créer un compte</string>
+    <string name="register_subtitle">Garde un historique de tes demandes</string>
+    <string name="register_button">Créer un compte</string>
+    <string name="register_already_account_link">Déjà un compte ? Se connecter</string>
+    <string name="register_error_required_fields">Remplis l\'e-mail et le mot de passe.</string>
+    <string name="register_error_generic">Impossible de créer le compte. Réessaie.</string>
+
+    <!-- Erreurs génériques -->
+    <string name="error_network">Connexion internet indisponible. Vérifie ton réseau.</string>
+    <string name="back_button">← Retour</string>
+
+    <!-- Recherche -->
+    <string name="search_title">Professionnels disponibles</string>
+    <string name="search_specialty_hint">Filtrer par nom ou spécialité</string>
+    <string name="search_my_requests_button">Mes demandes</string>
+    <string name="search_my_account_button">Mon compte</string>
+    <string name="search_empty_state">Aucun professionnel disponible pour le moment.</string>
+    <string name="search_no_results">Aucun professionnel ne correspond à ce filtre.</string>
+    <string name="search_error_generic">Le chargement a échoué. Réessaie.</string>
+    <string name="item_specialty_not_set">Spécialité non précisée</string>
+
+    <plurals name="search_results_count">
+        <item quantity="one">%1$d professionnel disponible</item>
+        <item quantity="other">%1$d professionnels disponibles</item>
+    </plurals>
+
+    <!-- Compte -->
+    <string name="account_title">Mon compte</string>
+    <string name="account_status_anonymous">Tu navigues sans compte. Crée un compte pour ne pas perdre tes demandes si tu changes de téléphone ou réinstalles l\'appli.</string>
+    <string name="account_status_registered">Connecté en tant que %1$s</string>
+    <string name="account_register_button">Créer un compte</string>
+    <string name="account_logout_button">Se déconnecter</string>
+    <string name="account_register_success">Compte créé avec succès.</string>
+    <string name="account_error_required_fields">Remplis l\'e-mail et le mot de passe.</string>
+    <string name="account_error_generic">Une erreur est survenue. Réessaie.</string>
+
+    <!-- Profil professionnel -->
+    <string name="profile_verified_badge">Professionnel vérifié</string>
+    <string name="profile_request_button">Demander un rendez-vous</string>
+    <string name="profile_error_not_found">Ce profil n\'est plus disponible.</string>
+    <string name="profile_error_generic">Impossible de charger ce profil. Réessaie.</string>
+    <string name="profile_specialty_not_set">Spécialité non précisée</string>
+    <string name="profile_cabinet_not_set">Cabinet non précisé</string>
+    <string name="profile_address_not_set">Adresse non précisée</string>
+
+    <!-- Formulaire de demande -->
+    <string name="request_form_title">Demande de rendez-vous</string>
+    <string name="request_form_name_hint">Nom complet</string>
+    <string name="request_form_phone_hint">Téléphone</string>
+    <string name="request_form_email_hint">E-mail</string>
+    <string name="request_form_address_hint">Adresse</string>
+    <string name="request_form_service_hint">Service demandé (ex. Séance à domicile)</string>
+    <string name="request_form_pick_date">Choisir une date souhaitée</string>
+    <string name="request_form_period_label">Période préférée</string>
+    <string name="request_form_type_label">Lieu du rendez-vous</string>
+    <string name="request_form_type_cabinet">Cabinet</string>
+    <string name="request_form_type_home">Domicile</string>
+    <string name="request_form_message_hint">Message pour le professionnel (optionnel)</string>
+    <string name="request_form_submit">Envoyer la demande</string>
+    <string name="request_form_error_required_fields">Remplis au moins le nom, le téléphone et la date souhaitée.</string>
+    <string name="request_form_error_generic">L\'envoi a échoué. Réessaie.</string>
+    <string name="request_form_success">Demande envoyée !</string>
+
+    <!-- Mes demandes -->
+    <string name="my_requests_title">Mes demandes</string>
+    <string name="my_requests_empty_state">Tu n\'as encore envoyé aucune demande.</string>
+    <string name="my_requests_date_prefix">Souhaité : %1$s</string>
+    <string name="my_requests_proposal_badge">Nouvelle proposition</string>
+    <string name="my_requests_error_generic">Impossible de charger tes demandes.</string>
+
+    <!-- Détail d'une demande -->
+    <string name="request_detail_title">Détail de la demande</string>
+    <string name="request_detail_service_label">Service</string>
+    <string name="request_detail_requested_date_label">Date souhaitée</string>
+    <string name="request_detail_period_label">Période préférée</string>
+    <string name="request_detail_type_label">Lieu</string>
+    <string name="request_detail_message_label">Message</string>
+    <string name="request_detail_status_label">Statut</string>
+    <string name="request_detail_proposal_title">Le professionnel propose :</string>
+    <string name="request_detail_accept">Accepter</string>
+    <string name="request_detail_decline">Refuser</string>
+    <string name="request_detail_proposal_accepted">Proposition acceptée.</string>
+    <string name="request_detail_proposal_declined">Proposition refusée.</string>
+    <string name="request_detail_error_generic">Impossible de charger cette demande.</string>
+    <string name="request_detail_service_not_set">Non précisé</string>
+</resources>

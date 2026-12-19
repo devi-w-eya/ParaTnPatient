@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Même bleu médical que l'appli professionnelle, pour rester cohérent visuellement. -->
+    <color name="para_primary">#006699</color>
+    <color name="para_secondary">#5C7A8A</color>
+    <color name="para_background">#F5F5F5</color>
+    <color name="para_error">#D32F2F</color>
+    <color name="para_success">#2E7D32</color>
+    <color name="para_divider">#E3E8EB</color>
+    <color name="white">#FFFFFF</color>
+    <color name="black">#000000</color>
+</resources>
