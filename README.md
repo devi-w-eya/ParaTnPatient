@@ -31,5 +31,3 @@ This app lets a patient search for a paramedical professional and send them an a
 3. Add your own `google-services.json` (Firebase config) to the `app/` directory
 4. Run on an emulator or device
 
-## Status
-🚧 In development — part of a school project (team of 2).
